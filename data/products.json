@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:39:43.316573+00:00",
+  "generated_at": "2026-12-02T19:43:55.016280+00:00",
   "source": "https://www.eman.uz",
   "products": [
     {
@@ -19938,19 +19938,15 @@
     {
       "eman_id": "/ru/product/20413",
       "source_url": "https://www.eman.uz/ru/product/20413/",
-      "sku": "15.0049",
+      "sku": "",
       "name": "Блок питания AQ MAX 220V/12V IP20 200W",
       "brand": "YECHIM LIGHTING",
       "eman_group": "Мебельная подсветка",
       "category": "Мебельная подсветка",
-      "price": 288000,
+      "price": 0.0288,
       "currency": "UZS",
-      "image_url": "https://www.eman.uz/media/product_images/15.0049.webp",
-      "additional_images": [
-        "https://www.eman.uz/media/product_images/15.0049_2.webp",
-        "https://www.eman.uz/media/product_images/15.0049_3.webp",
-        "https://www.eman.uz/media/product_images/15.0049_4.webp"
-      ],
+      "image_url": "https://www.eman.uz/media/product_thumbnails/6127522ac7ecf715ae8feb24.jpg",
+      "additional_images": [],
       "stock_quantity": null,
       "stock_unit": "",
       "extra": {},
