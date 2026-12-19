@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:42:54.029318+00:00",
+  "generated_at": "2026-12-19T03:38:01.132683+00:00",
   "source": "https://www.eman.uz",
   "products": [
     {
@@ -12818,6 +12818,24 @@
       "stock_unit": "",
       "extra": {},
       "id": "/ru/product/18866",
+      "published": false
+    },
+    {
+      "eman_id": "/ru/product/18867",
+      "source_url": "https://www.eman.uz/ru/product/18867/",
+      "sku": "L-1244",
+      "name": "LC 54 Механизм раздвижной системы 18-25мм (3 двери)#/LC 54 Sliding System Mechanism 18-25mm#",
+      "brand": "STARAX",
+      "eman_group": "Starax",
+      "category": "Starax",
+      "price": 1649553,
+      "currency": "UZS",
+      "image_url": "https://www.eman.uz/media/product_images/L-1241_VGUy2EX.jpeg",
+      "additional_images": [],
+      "stock_quantity": null,
+      "stock_unit": "",
+      "extra": {},
+      "id": "/ru/product/18867",
       "published": false
     },
     {
